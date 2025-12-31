@@ -1,0 +1,60 @@
+[
+  {
+    "id": "1767160247991",
+    "items": [
+      {
+        "id": "6954b5316935ab072f59e4b3",
+        "title": "Smart Watch",
+        "price": 2499,
+        "quantity": 2
+      }
+    ],
+    "shippingAddress": {
+      "firstName": "Hamza",
+      "lastName": "Khan",
+      "email": "hamza@gmail.com",
+      "phone": "03045454545",
+      "country": "Pakistan",
+      "city": "Peshawar",
+      "postalCode": "250000",
+      "address": "Street no 4 Shabqadar",
+      "companyName": "Amazaon guy",
+      "shippingMethod": "standard"
+    },
+    "shippingPrice": 10,
+    "totalPrice": 5008,
+    "status": "shipped",
+    "createdAt": "2025-12-31T05:50:47.991Z",
+    "note": "",
+    "customerEmail": "hamza@gmail.com"
+  },
+  {
+    "id": "1767160316637",
+    "items": [
+      {
+        "id": "6954b5016935ab072f59e4ab",
+        "title": "Cantilever chair",
+        "price": 33000,
+        "quantity": 1
+      }
+    ],
+    "shippingAddress": {
+      "firstName": "Faizan",
+      "lastName": "Pervez",
+      "email": "faizanpervez005@gmail.com",
+      "phone": "03045417033",
+      "country": "Pakistan",
+      "city": "Peshawar",
+      "postalCode": "25000",
+      "address": "Michani Mohmand agency, Peshawar",
+      "companyName": "",
+      "shippingMethod": "standard"
+    },
+    "shippingPrice": 10,
+    "totalPrice": 33010,
+    "status": "pending",
+    "createdAt": "2025-12-31T05:51:56.637Z",
+    "note": "",
+    "customerEmail": "faizanpervez005@gmail.com"
+  }
+]
